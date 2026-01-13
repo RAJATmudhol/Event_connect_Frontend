@@ -1,0 +1,71 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      
+  justify-content: center; 
+  min-height: 100vh;       
+  text-align: center;
+}
+
+.details {
+  margin-bottom: 20px;
+  color: rgb(147, 221, 135);
+}
+
+.seat_list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.seat {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.seat.free {
+  background-color: #fff;
+  color: #000;
+}
+
+.seat.selected {
+  background-color: lightgreen;
+  color: #000;
+}
+
+.seat.booked {
+  background-color: #aaa;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.seat.booked-by-user {
+  background-color: green;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.book-button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #cb5050;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.book-button:hover {
+  background-color: #45a049;
+}

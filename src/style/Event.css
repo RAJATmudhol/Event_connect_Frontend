@@ -1,0 +1,22 @@
+.Enents {
+  display: flex;
+  overflow-x: auto;      
+  gap: 26px;             
+  padding: 20px;
+  scroll-behavior: smooth;
+}
+
+.onevent {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.onevent:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

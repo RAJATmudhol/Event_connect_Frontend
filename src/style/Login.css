@@ -1,0 +1,32 @@
+.main{
+   
+     height: 100vh;
+    
+    
+}
+.fields{
+  
+     display: flex;
+   
+    align-items:center;
+    justify-content:center;
+     flex-direction: column;
+       height: 100vh;
+ background-color: rgb(216, 225, 230);
+     
+}
+.main input {
+  margin: 8px 0;           
+  padding: 10px;
+  width: 350px;
+}
+
+.main button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  cursor: pointer;
+   width: 200px;
+}
+
+
+ 
